@@ -1,0 +1,13 @@
+node_modules
+dist
+.turbo
+.DS_Store
+*.log
+*.tgz
+apps/web/dist
+apps/server/dist
+apps/server/data/database.json
+apps/server/prisma/dev.db
+apps/server/prisma/dev.db-journal
+apps/server/.env
+apps/server/generated

@@ -1,0 +1,21 @@
+{
+  "name": "pet-shop-system",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/web",
+    "apps/server"
+  ],
+  "scripts": {
+    "install:all": "npm.cmd install --workspaces",
+    "dev": "concurrently \"npm.cmd run dev:web\" \"npm.cmd run dev:server\"",
+    "dev:web": "npm.cmd run dev --workspace apps/web",
+    "dev:server": "npm.cmd run dev --workspace apps/server",
+    "build": "npm.cmd run build --workspaces",
+    "db:push": "npm.cmd run db:push --workspace apps/server",
+    "db:seed": "npm.cmd run db:seed --workspace apps/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
